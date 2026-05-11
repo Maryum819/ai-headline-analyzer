@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+  <h1>🚀 Create Account</h1>
+  <p>Join AI Headline Analyzer</p>
+
+  <div class="input-group">
+    <input type="email" id="email" placeholder=" " required>
+    <label>Email</label>
+    <div class="error" id="emailError"></div>
+  </div>
+
+  <div class="input-group">
+    <input type="password" id="password" placeholder=" " required>
+    <label>Password</label>
+    <div class="error" id="passError"></div>
+  </div>
+
+  <div class="input-group">
+    <input type="password" id="confirm" placeholder=" " required>
+    <label>Confirm Password</label>
+    <div class="error" id="confirmError"></div>
+  </div>
+
+  <span class="toggle" onclick="togglePassword()">👁 Show Password</span>
+
+  <button onclick="signup()">Create Account</button>
+
+  <p style="margin-top:12px;">
+    Already have an account? 
+    <a href="index.html">Login</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+  <h1>Welcome Back</h1>
+  <p>Login to continue</p>
+
+  <div class="input-group">
+    <input type="email" id="loginEmail" required placeholder=" ">
+    <label>Email</label>
+    <div class="error" id="loginEmailError"></div>
+  </div>
+
+  <div class="input-group">
+    <input type="password" id="loginPassword" required placeholder=" ">
+    <label>Password</label>
+    <div class="error" id="loginPassError"></div>
+  </div>
+
+  <span class="toggle" onclick="toggleLoginPassword()">👁 Show Password</span>
+
+  <button id="loginBtn" onclick="login()">Login</button>
+
+  <p style="margin-top:10px;">
+    <a href="signup.html">Create Account</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
